@@ -1,0 +1,25 @@
+#map {
+    height: 520px;
+    width: 1200px;
+    border: 5px solid chocolate; 
+}
+
+#destination {
+    width: 300px;
+    padding: 10px;
+    
+}
+.color-text {
+    color:chocolate;
+  }
+  
+.centered-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 800px; /* Set the height to the full viewport height */
+}
+
+.centered-content {
+    text-align: center;
+}
